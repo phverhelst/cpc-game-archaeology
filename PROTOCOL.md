@@ -185,7 +185,7 @@ The code also documents its authors. Once the subsystems are understood, collect
 - the names of files on the disk;
 - the credits and any testimony.
 
-Compare the result with `DEVELOPMENT_PLAN.md`. Mutants' version of this document shows a library of primitives written first, then sixteen zones written as short scripts in assembler, in order. It also shows a feature switched off, an orphan program, and a progression added last.
+Add the techniques found to `TECHNIQUES.md`, the shared dictionary, with the game, the year, the addresses and the status. Compare the result with `DEVELOPMENT_PLAN.md`. Mutants' version of this document shows a library of primitives written first, then sixteen zones written as short scripts in assembler, in order. It also shows a feature switched off, an orphan program, and a progression added last.
 
 ## Repository layout for a game
 

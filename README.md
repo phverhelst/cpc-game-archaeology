@@ -10,6 +10,7 @@ The approach is that of a museum curator. The game's binary is the only source o
 |---|---|
 | `PROTOCOL.md` | The method, phase by phase, with the pitfalls met on two games (version 2) |
 | `LEGAL_AND_ETHICS.md` | What is never committed, credit, and how to contact authors and rights holders |
+| `TECHNIQUES.md` | A dictionary of the techniques found in the games studied: the constraint, the solution, where and when it was found |
 | `DEVELOPMENT_PLAN.md` | The other way round: how a game like these could be designed and planned, step by step |
 | `CONTRIBUTING.md` | How to contribute, and what is wanted |
 | `cpcarch/` | The toolkit (Python) |
@@ -35,7 +36,7 @@ Installation: Python 3.9 or later, then `pip install -e .` from this folder. Thi
 | Game | Repository | Status |
 |---|---|---|
 | *The Sacred Armour of Antiriad* (Palace Software, 1986) | `cpc-game-archaeology-antiriad` | Movement, objects and enemies, rooms, status panel, sound driver and music, ending, loader of the CNGSoft disk conversion: modelled and verified; playable sandbox |
-| *Mutants* (Denton Designs and Choice Software, Ocean, 1987) | `cpc-game-archaeology-mutants` (in preparation) | Ship, three weapons, the mutant colony engine and the creature programs of all 16 zones, maps, objects and delivery: modelled and verified; register of routines; playable viewer of the 16 zones |
+| *Mutants* (Denton Designs and Choice Software, Ocean, 1987) | `cpc-game-archaeology-mutants` (in preparation) | Ship, three weapons, the mutant colony engine and the creature programs of all 16 zones, maps, objects and delivery, title music player: modelled and verified; loading screen; register of routines; playable viewer of the 16 zones |
 
 The Mutants study needed a 128 KB machine (RAM banking), firmware file calls for the loader and a corrected VSYNC. These live in the Mutants repository for now and are to move into `cpcarch`.
 
