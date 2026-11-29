@@ -36,7 +36,7 @@ Installation: Python 3.9 or later, then `pip install -e .` from this folder. Thi
 | Game | Repository | Status |
 |---|---|---|
 | *The Sacred Armour of Antiriad* (Palace Software, 1986) | `cpc-game-archaeology-antiriad` | Movement, objects and enemies, rooms, status panel, sound driver and music, ending, loader of the CNGSoft disk conversion: modelled and verified; playable sandbox |
-| *Mutants* (Denton Designs and Choice Software, Ocean, 1987) | `cpc-game-archaeology-mutants` (in preparation) | Ship, three weapons, the mutant colony engine and the creature programs of all 16 zones, maps, objects and delivery, title music player: modelled and verified; loading screen; register of routines; playable viewer of the 16 zones |
+| *Mutants* (Denton Designs and Choice Software, Ocean, 1987) | [`cpc-game-archaeology-mutants`](https://github.com/phverhelst/cpc-game-archaeology-mutants) | Ship, three weapons, the mutant colony engine and the creature programs of all 16 zones, maps, objects and delivery, title music player: modelled and verified; loading screen; register of routines; playable viewer of the 16 zones |
 
 The Mutants study needed a 128 KB machine (RAM banking), firmware file calls for the loader and a corrected VSYNC. These live in the Mutants repository for now and are to move into `cpcarch`.
 
