@@ -15,6 +15,7 @@ The approach is that of a museum curator. The game's binary is the only source o
 | `CONTRIBUTING.md` | How to contribute, and what is wanted |
 | `cpcarch/` | The toolkit (Python) |
 | `templates/` | Starting points for a game repository |
+| `projects/` | Notes on games that may be studied later, including games on other machines |
 
 ## The toolkit
 
@@ -35,8 +36,14 @@ Installation: Python 3.9 or later, then `pip install -e .` from this folder. Thi
 
 | Game | Repository | Status |
 |---|---|---|
-| *The Sacred Armour of Antiriad* (Palace Software, 1986) | `cpc-game-archaeology-antiriad` | Movement, objects and enemies, rooms, status panel, sound driver and music, ending, loader of the CNGSoft disk conversion: modelled and verified; playable sandbox |
+| *The Sacred Armour of Antiriad* (Palace Software, 1986) | [`cpc-game-archaeology-antiriad`](https://github.com/phverhelst/cpc-game-archaeology-antiriad) | Movement, objects and enemies, rooms, status panel, sound driver and music, ending, loader of the CNGSoft disk conversion: modelled and verified; playable sandbox |
 | *Mutants* (Denton Designs and Choice Software, Ocean, 1987) | [`cpc-game-archaeology-mutants`](https://github.com/phverhelst/cpc-game-archaeology-mutants) | Ship, three weapons, the mutant colony engine and the creature programs of all 16 zones, maps, objects and delivery, title music player: modelled and verified; loading screen; register of routines; playable viewer of the 16 zones |
+| *Theatre Europe* (PSS / ERE Informatique, 1985) | [`cpc-game-archaeology-theatre-europe`](https://github.com/phverhelst/cpc-game-archaeology-theatre-europe) | A wargame of fifteen turns, NATO against the Warsaw Pact: the French disk release studied against the promise of its box and manual |
+| *The Sentinel* (Geoff Crammond, Firebird, 1987) | [`cpc-game-archaeology-sentinel`](https://github.com/phverhelst/cpc-game-archaeology-sentinel) | The ARMOURLOC protection run as it is; the 6502-to-Z80 translation from the BBC version; fidelity checked on 204 landscapes (same terrain, different secret codes) |
+| *Game Over* (Dinamic / Imagine, 1987) | [`cpc-game-archaeology-game-over`](https://github.com/phverhelst/cpc-game-archaeology-game-over) | The protection; a game compiled from a BASIC-like source shared with the Spectrum version; 43 rooms, sprites and sound effects |
+| *Orphée : Voyage aux Enfers* (Loriciels, 1985) | [`cpc-game-archaeology-orphee`](https://github.com/phverhelst/cpc-game-archaeology-orphee) | A text adventure as a rule engine: rules and parser modelled and verified; a complete solution replayed to victory; explorer and simulator generated from the user's copy |
+
+Studies under way, not yet published: *Airwolf* (Elite, 1985), *Bataille pour R.F.A.* / *Battlefield Germany* (PSS, 1987), *Wizball*.
 
 The Mutants study needed a 128 KB machine (RAM banking), firmware file calls for the loader and a corrected VSYNC. These live in the Mutants repository for now and are to move into `cpcarch`.
 
