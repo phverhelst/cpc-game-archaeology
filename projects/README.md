@@ -9,6 +9,7 @@ CPC and the Z80; a note on another machine says what a port of the method would 
 
 | Game | Machine | Note | Question |
 |---|---|---|---|
+| *Elite* (Firebird / Torus, 1985-1986) | Amstrad CPC | [`ELITE.md`](ELITE.md) | The strategic layer against the BBC original: the 2,048 systems, markets, ranks, and the missions' triggers (the title Archangel) |
 | *XDR: X-Dazedly-Ray* (UNIPACC, 1990) | Mega Drive | [`XDR.md`](XDR.md) | Why is a ship that is playable so frustrating to fly? |
 | *Nostalgia 1907* (Sur de Wave, 1991) | Mega-CD | [`NOSTALGIA_1907.md`](NOSTALGIA_1907.md) | Reading the game's text and its branching without the language barrier |
 | *Tenka Fubu: Eiyuutachi no Houkou* (Game Arts, 1991) | Mega-CD | [`TENKA_FUBU.md`](TENKA_FUBU.md) | Making a Japanese-only strategy game understandable: rules, phases, commands |
